@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -1 68 68" width="128" height="128" role="img" aria-label="ShareWatch">
+  <!-- ShareWatch "Warden": a shield (guard) enclosing a satellite tracking a
+       shared file on its orbit (watch). Brand blue #1a56db. -->
+  <path d="M32 6 L54 14 V31 Q54 49 32 60 Q10 49 10 31 V14 Z" fill="#1a56db"/>
+  <circle cx="32" cy="31" r="14.5" fill="none" stroke="#fff" stroke-width="2.4" opacity="0.55"/>
+  <circle cx="32" cy="31" r="6" fill="#fff"/>
+  <circle cx="43.5" cy="21.5" r="4.1" fill="#fff"/>
+</svg>

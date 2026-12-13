@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sharewatch",
+  "displayName": "ShareWatch",
+  "version": "1.0.0",
+  "description": "AI governance for Google Workspace files. The agent reaches only the files you share. Every action logged. Nothing retained.",
+  "author": {
+    "name": "SynapsiumLabs",
+    "url": "https://sharewatch.ai"
+  },
+  "homepage": "https://sharewatch.ai",
+  "repository": "https://github.com/ShareWatch-AI/sharewatch-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai-governance",
+    "ai-access-governance",
+    "google-drive",
+    "google-workspace",
+    "docs",
+    "sheets",
+    "slides",
+    "governance",
+    "audit",
+    "access-control",
+    "security"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "I've got to get started exercising, please make me a starter plan in a spreadsheet that I can use to track progress",
+    "Hey Gemini, ask me to name a Google Doc I can share, and then summarize the key points",
+    "Ask me which file you can mark as read-only so agents can see it but never change it"
+  ]
+}
